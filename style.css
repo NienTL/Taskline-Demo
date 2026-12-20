@@ -1,0 +1,6 @@
+body { font-family: system-ui, sans-serif; max-width: 640px; margin: 40px auto; padding: 0 16px; color: #222; }
+.button { display: inline-block; padding: 8px 16px; border-radius: 8px; background: #222; color: #fff; text-decoration: none; border: 0; cursor: pointer; }
+.button:disabled { background: #bbb; cursor: not-allowed; }
+.card { border: 1px solid #ddd; border-radius: 12px; padding: 16px; margin: 12px 0; }
+label { display: block; margin: 12px 0 4px; }
+input { padding: 8px; width: 100%; box-sizing: border-box; }
