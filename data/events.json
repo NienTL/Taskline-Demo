@@ -1,0 +1,5 @@
+[
+  { "id": "e1", "book": "原子習慣", "date": "2027-01-08", "place": "圖書館 3F 討論室", "capacity": 3 },
+  { "id": "e2", "book": "被討厭的勇氣", "date": "2027-01-15", "place": "學生活動中心 201", "capacity": 5 },
+  { "id": "e3", "book": "人類大歷史", "date": "2027-01-22", "place": "線上（Google Meet）", "capacity": 10 }
+]
